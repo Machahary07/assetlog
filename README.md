@@ -125,24 +125,3 @@ assetlog/
     ├── 15.png
     └── 16.png
 ```
-
-## Security Note
-
-This is a basic implementation for demonstration purposes. In a production environment, you should:
-- Use prepared statements to prevent SQL injection
-- Implement proper authentication and authorization
-- Validate and sanitize all user inputs
-- Use HTTPS for secure communication
-
-## Contributing
-
-This is a simple educational project. Feel free to fork and enhance with additional features like:
-- Edit/update functionality
-- User authentication
-- Asset categories
-- Search and filtering
-- Export to CSV/PDF
-
-## License
-
-This project is open source and available under the MIT License.
